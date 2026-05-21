@@ -1,0 +1,103 @@
+﻿<Window x:Class="AssistiveTouch.MenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+
+        Width="320"
+        Height="320"
+
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+
+        Topmost="True"
+        ShowInTaskbar="False"
+
+        Activated="Window_Activated"
+        Deactivated="Window_Deactivated">
+
+    <Window.Resources>
+
+        <Style x:Key="IconButtonStyle" TargetType="Button">
+            <Setter Property="Width" Value="60"/>
+            <Setter Property="Height" Value="60"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="RenderTransformOrigin" Value="0.5,0.5"/>
+
+            <Style.Triggers>
+
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Opacity" Value="0.8"/>
+                </Trigger>
+
+            </Style.Triggers>
+        </Style>
+
+    </Window.Resources>
+
+    <Canvas>
+
+        <!-- 中央ロック -->
+        <Button Width="70" Height="70"
+                Canvas.Left="125"
+                Canvas.Top="125"
+                Panel.ZIndex="999"
+                Click="lock_Click"
+                Background="Transparent"
+                BorderThickness="0">
+            <Image Source="/Assets/カギアイコン.png"/>
+        </Button>
+
+        <!-- 円形ボタン -->
+        <Button x:Name="btn1" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="mail_Click">
+            <Image Source="/Assets/メールの無料アイコンその5.png"/>
+        </Button>
+
+        <Button x:Name="btn2" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="browser_Click">
+            <Image Source="/Assets/pngwing.com.png"/>
+        </Button>
+
+        <Button x:Name="btn3" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="visualstudio_Click">
+            <Image Source="/Assets/Visual-Studio-Logo.png"/>
+        </Button>
+
+        <Button x:Name="btn4" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="Roster_Click">
+            <Image Source="/Assets/kinmu.png"/>
+        </Button>
+
+        <Button x:Name="btn5" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="groupware_click">
+            <Image Source="/Assets/人物アイコン　チーム.png"/>
+        </Button>
+
+        <Button x:Name="btn6" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="LLM_Click">
+            <Image Source="/Assets/脳のイラスト12.png"/>
+        </Button>
+
+        <Button x:Name="btn7" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="teams_Click">
+            <Image Source="/Assets/teams.png"/>
+        </Button>
+
+        <Button x:Name="btn8" Style="{StaticResource IconButtonStyle}"
+                Canvas.Left="130" Canvas.Top="130"
+                Click="backlog_Click">
+            <Image Source="/Assets/backlog-removebg-preview.png"/>
+        </Button>
+
+    </Canvas>
+
+</Window>

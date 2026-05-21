@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+
+# Build files
+bin/
+obj/
+
+# User settings
+*.user
+*.suo
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
